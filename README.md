@@ -1,2 +1,29 @@
-# BELL-SYSTEM
-شركة BELL SYSTEM هي الرائدة في تقديم خدمات تسليك المجاري وصيانة أنظمة الصرف الصحي في الشارقة. نتميز باستخدام أحدث التقنيات وفريق عمل محترف لتوفير حلول فعالة وسريعة لجميع مشكلات المجاري، بما في ذلك إزالة الانسدادات، شفط البيارات، تنظيف الأنابيب، ومعالجة الروائح الكريهة. خدماتنا متوفرة على مدار الساعة لضمان راحتك وكفاءة أنظمة الصرف لديك.
+# BELL SYSTEM | دليل خدمات الشارقة
+
+مستودع أرشيفي داعم لمحتوى **BELL SYSTEM** في الشارقة. تم تنظيمه لتوجيه الزائر إلى الصفحات الرسمية والأدلة الحديثة بدل تكرار المحتوى أو الاعتماد على روابط قديمة.
+
+## الموقع الرسمي
+
+- [BELL SYSTEM](https://bellsystem35.com/)
+- [خدمات الصرف الصحي في الشارقة](https://bellsystem35.com/خدمة-صرف-صحي/)
+- [مكافحة الحشرات والآفات](https://bellsystem35.com/مكافحة-الحشرات-في-الشارقة-النمل-الأبي/)
+- [خدمات العزل في الشارقة](https://bellsystem35.com/خدمات-العزل-في-الشارقة-عزل-مائي-وحراري/)
+
+## أدلة GitHub Pages الحديثة
+
+- [مكافحة الحمام والطيور](https://bellsystem35.github.io/-24-BELL-SYSTEM/)
+- [مكافحة النمل الأبيض والرمة](https://bellsystem35.github.io/-24-BELL-SYSTEM/termite-control-sharjah/)
+- [مكافحة الفئران والقوارض](https://bellsystem35.github.io/-24-BELL-SYSTEM/rodent-control-sharjah/)
+- [مكافحة الصراصير](https://bellsystem35.github.io/-24-BELL-SYSTEM/cockroach-control-sharjah/)
+- [تسليك المجاري](https://bellsystem35.github.io/-24-BELL-SYSTEM/drain-unblocking-sharjah/)
+- [تنظيف بالوعات المجاري](https://bellsystem35.github.io/-24-BELL-SYSTEM/drain-cleaning-sharjah/)
+- [شفط المجاري والبيارات](https://bellsystem35.github.io/-24-BELL-SYSTEM/sewer-suction-sharjah/)
+- [معالجة روائح المجاري](https://bellsystem35.github.io/-24-BELL-SYSTEM/sewer-odor-treatment-sharjah/)
+
+## التواصل
+
+- الهاتف: [0528913062](tel:+971528913062)
+- واتساب: [إرسال طلب خدمة](https://wa.me/971528913062)
+- [BELL SYSTEM على 2GIS](https://2gis.ae/ar/sharjah/firm/70000001097609823)
+
+> المحتوى التجاري الكامل والأسعار وطلبات الخدمة تبقى على الموقع الرسمي. هذا المستودع دليل روابط داعم فقط.
